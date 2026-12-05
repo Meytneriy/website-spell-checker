@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Website Spell Checker</title>
+<style>
+  body{max-width:720px;margin:40px auto;padding:0 20px;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1d1f24}
+  h1{font-size:28px;margin-bottom:4px}h2{font-size:19px;margin-top:28px}
+  .muted{color:#5d6470}code{background:#f1f3f5;padding:1px 5px;border-radius:4px}
+</style>
+</head>
+<body>
+<h1>Privacy policy</h1>
+<p class="muted">Website Spell Checker: Proofread Any Page (browser extension). Last updated: December 5, 2026.</p>
+
+<h2>Summary</h2>
+<p>The extension checks spelling on your own computer. It does not collect, sell or share the text of the pages you check, your browsing history or any personal information. It has no analytics, no tracking and no advertising.</p>
+
+<h2>Page content</h2>
+<p>When you click the extension's toolbar icon or press its keyboard shortcut, it reads the text of the current tab and checks it against dictionaries that are built into the extension. This happens entirely inside your browser. The text is not sent to us or to anyone else, and it is not stored after you close the panel. To tell you what you fixed when you check a page again, the extension remembers the findings of the last check of each page: the page address and the flagged words, not the page text. It keeps them in the browser's session memory (<code>chrome.storage.session</code>) for up to 40 pages, and they are erased when you close the browser.</p>
+<p>With the Pro whole-site scan, the extension downloads the pages of the site you entered, directly from that site, with your browser, and checks them the same way. Before the first scan of a site, the browser asks your permission to read that site. Results stay on the scan page until you close it. A CSV report is created only when you click "Export CSV" and is saved to your own computer.</p>
+
+<h2>What is stored on your computer</h2>
+<p>The extension uses the browser's local extension storage (<code>chrome.storage.local</code>) for:</p>
+<ul>
+  <li>words you added to your personal dictionary;</li>
+  <li>your settings (default dictionary language, panel side, whether to check italic text);</li>
+  <li>words and placeholders you hid with Ignore, for your last 300 pages, so they stay hidden when you come back. Each page is stored under a fingerprint (a hash) of its address, not the address itself;</li>
+  <li>the dictionary you picked in the panel for a website, stored the same way under a fingerprint of the website's address;</li>
+  <li>your Pro license key, the result of its last check and the time of that check.</li>
+</ul>
+<p>This data never leaves your browser, except the license key as described below. Removing the extension deletes it. You can also clear the hidden words and picked dictionaries with "Forget" and remove the key on the extension's Settings page.</p>
+
+<h2>License check (Pro only)</h2>
+<p>If you enter a Pro license key, the extension sends that key and the product identifier to Gumroad's license API (<code>https://api.gumroad.com/v2/licenses/verify</code>) to confirm the purchase, and repeats the check about every two weeks. Nothing else is sent: no page text, no URLs, no browsing data. The extension does not keep the buyer details that Gumroad returns. Gumroad processes the request under its own privacy policy: <a href="https://gumroad.com/privacy">gumroad.com/privacy</a>. Payments are handled by Gumroad; the extension never sees your payment details.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li><strong>activeTab</strong> and <strong>scripting</strong>: to read and mark the text of the tab you are looking at, only after you click the extension.</li>
+  <li><strong>storage</strong>: to keep your dictionary, settings, the words you hid with Ignore and your license status on your computer, and the findings of your last checks in memory until the browser closes.</li>
+  <li><strong>Access to api.gumroad.com</strong>: to check a Pro license key.</li>
+  <li><strong>Optional access to a website</strong>: asked only when you start a Pro whole-site scan, for that one site, so the extension can read its pages. You can remove it at any time on the extension's details page in the browser.</li>
+</ul>
+
+<h2>Children</h2>
+<p>The extension is a work tool and is not directed at children.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published on this page with a new date.</p>
+
+<h2>Contact</h2>
+<p>Use the developer contact shown on the extension's Chrome Web Store page.</p>
+</body>
+</html>
